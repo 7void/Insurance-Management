@@ -1,0 +1,1 @@
+Customer DetailsCustomer ID: CUST101Name: Rahul SharmaAge: 32City: PunePolicy ID: POL1001

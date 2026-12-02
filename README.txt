@@ -1,0 +1,1 @@
+Insurance Policy Management SystemCompany: ABC InsuranceProject: Policy ManagementVersion: 1.0Purpose:To maintain insurance policy,customer, premium and claim information.
