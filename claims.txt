@@ -1,1 +1,2 @@
 Claim Management – Version 2Claim ID: CLM002Customer ID: CUST102Claim Type: Vehicle AccidentClaim Amount: 75000Claim Status: Under ReviewClaim Verification: Mandatory
+Claim Approval: Manager Authorization Required
