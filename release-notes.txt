@@ -1,0 +1,1 @@
+Insurance Management SystemRelease Version: 2.0Features:1. Policy Management2. Customer Management3. Premium Calculation4. Claim Management5. Claim Verification6. Insurance Coverage UpdatesRelease Status: Ready for Production
