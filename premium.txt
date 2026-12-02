@@ -1,1 +1,2 @@
 Premium DetailsPolicy ID: POL1001Annual Premium: 12000Payment Mode: AnnualTax: 2160Total Amount: 14160
+New Premium CalculationPolicy Type: Health InsuranceBase Premium: 15000Additional Cover: 2000
