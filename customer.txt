@@ -1,1 +1,1 @@
-Customer DetailsCustomer ID: CUST101Name: Rahul SharmaAge: 32City: PunePolicy ID: POL1001
+Customer DetailsCustomer ID: CUST101Name: Rahul SharmaAge: 32City: PunePolicy ID: POL1001Mobile: 9876543210
